@@ -6,5 +6,5 @@
       * [[Community & Support]]
       * [[Contributing]]
       * [[Games Built With libGDX]]
-    * [[Tesla's Adventure]]
+    * **Tesla's Adventure**
       * [[Getting Started Guide]]
